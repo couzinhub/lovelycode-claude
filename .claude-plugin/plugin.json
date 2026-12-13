@@ -1,0 +1,19 @@
+{
+  "name": "lovelycode",
+  "version": "0.1.0",
+  "description": "Make and edit websites on Lovelycode from a conversation. Sign in once, nothing to paste.",
+  "author": {
+    "name": "Lovelycode",
+    "url": "https://lovelycode.app"
+  },
+  "homepage": "https://lovelycode.app/docs/connector",
+  "license": "MIT",
+  "keywords": [
+    "lovelycode",
+    "static hosting",
+    "website",
+    "deploy",
+    "mcp"
+  ],
+  "privacyPolicyUrl": "https://lovelycode.app/privacy"
+}

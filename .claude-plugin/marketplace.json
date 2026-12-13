@@ -1,0 +1,15 @@
+{
+  "name": "lovelycode",
+  "description": "Lovelycode: static website hosting, from a conversation.",
+  "owner": {
+    "name": "Lovelycode",
+    "url": "https://lovelycode.app"
+  },
+  "plugins": [
+    {
+      "name": "lovelycode",
+      "source": "./",
+      "description": "Make and edit websites on Lovelycode from a conversation. Sign in once, nothing to paste."
+    }
+  ]
+}

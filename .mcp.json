@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lovelycode": {
+      "type": "http",
+      "url": "https://lovelycode.app/mcp"
+    }
+  }
+}
