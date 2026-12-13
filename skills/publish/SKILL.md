@@ -52,6 +52,8 @@ Lovelycode"), the website follows the branch: every push updates it.
   website, a minute or more after the last. Another repository needs a new website.
   Never link a website that already has files of its own: it is refused.
 - `github_unavailable` or `deploy_running`: wait a minute and call again.
+- To stop following and edit by hand: `unlink_github`. The files stay. Say first that
+  linking it again is done on lovelycode.app, not from here.
 
 ## Sending files
 
