@@ -82,6 +82,6 @@ its own, not to one made with the tools above.
 
 ## What these tools do not do
 
-They do not delete a website, and they never read back a password or the value of an
-environment variable. Settings (Online or Offline, the address, a password, a custom
+They do not delete a website, and they never read back a password.
+Settings (Online or Offline, the address, a password, a custom
 domain) are `change_setting`, one per call.
